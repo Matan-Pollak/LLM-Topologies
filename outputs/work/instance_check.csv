@@ -1,0 +1,8 @@
+n,identical,switches,non_hbi_links
+64,True,10,73
+128,True,10,137
+256,True,10,265
+512,True,10,521
+1024,True,19,1042
+2048,True,37,2084
+4096,True,73,4168

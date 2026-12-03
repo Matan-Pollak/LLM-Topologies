@@ -1,0 +1,25 @@
+% Needs in the preamble:
+%   \usepackage{pgfplots} \pgfplotsset{compat=1.18} \usepgfplotslibrary{fillbetween}
+%   \definecolor{mplblue}{HTML}{1F77B4}\definecolor{mplorange}{HTML}{FF7F0E}\definecolor{mplgreen}{HTML}{2CA02C}
+%   \definecolor{mplred}{HTML}{D62728}\definecolor{mplpurple}{HTML}{9467BD}
+% CSVs are expected in Plots/.
+% tail_latency_bars_concurrent (plot_tail_latency_bars.py).
+% Columns: scheme, then per topology the mean P99 delay over the GPU pairs (ms) and its std over 20 seeds
+% (std is 0 for the deterministic schemes). Delay = bytes x hops / 50 GB/s, x1000.
+% y-axis: 0 to 1.05 x max(mean+std) = 8054.2.
+\begin{tikzpicture}
+\begin{axis}[
+  scale only axis, width=13.0000cm, height=7.0200cm,
+  xmin=-0.45, xmax=3.45, xtick={0,1,2,3}, xticklabels={Separate,Interleaved,Dispersed,Random},
+  ymin=0, scaled y ticks=false, ymax=8054.18, y tick label style={/pgf/number format/1000 sep={}},
+  xlabel={Placement scheme}, ylabel={P99 delay (ms)},
+  title={Tail latency (P99 delay) by placement and topology - concurrent job},
+  ymajorgrids, grid style={dashed, line width=0.25pt, gray!40},
+  legend style={at={(0.02,0.98)}, anchor=north west, font=\small}, legend cell align=left,
+  legend image code/.code={\draw[#1] (0cm,-0.1cm) rectangle (0.4cm,0.1cm);},
+]
+\addplot[ybar, bar width=0.8667cm, fill=mplblue, draw=white, error bars/.cd, y dir=both, y explicit, error bar style={black, line width=0.9pt}, error mark options={rotate=90, mark size=3pt, black, line width=0.9pt}] table[col sep=comma, x expr=\coordindex-0.26, y=FatTree, y error=FatTree_std] {Plots/tail_latency_bars_concurrent.csv}; \addlegendentry{Fat Tree}
+\addplot[ybar, bar width=0.8667cm, fill=mplorange, draw=white, error bars/.cd, y dir=both, y explicit, error bar style={black, line width=0.9pt}, error mark options={rotate=90, mark size=3pt, black, line width=0.9pt}] table[col sep=comma, x expr=\coordindex, y=HyperX, y error=HyperX_std] {Plots/tail_latency_bars_concurrent.csv}; \addlegendentry{HyperX}
+\addplot[ybar, bar width=0.8667cm, fill=mplgreen, draw=white, error bars/.cd, y dir=both, y explicit, error bar style={black, line width=0.9pt}, error mark options={rotate=90, mark size=3pt, black, line width=0.9pt}] table[col sep=comma, x expr=\coordindex+0.26, y=DragonflyPlus, y error=DragonflyPlus_std] {Plots/tail_latency_bars_concurrent.csv}; \addlegendentry{Dragonfly+}
+\end{axis}
+\end{tikzpicture}

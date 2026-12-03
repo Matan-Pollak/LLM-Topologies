@@ -1,0 +1,15 @@
+📂 Found 55 delay summary CSV(s) to process
+📊 Saved average delay percentiles plot: /home/user/tmp/tmp0q6fd34m/avg.png
+📄 Saved average delay percentiles CSV: /home/user/tmp/tmp0q6fd34m/avg.csv
+                                        item      value
+               Fig 9 Fat-tree: P50 delay (s)   0.137152
+               Fig 9 Fat-tree: P97 delay (s)  79.714764
+               Fig 9 Fat-tree: P99 delay (s)  79.714775
+                 Fig 9 HyperX: P50 delay (s)   0.205947
+                 Fig 9 HyperX: P97 delay (s)  32.126089
+                 Fig 9 HyperX: P99 delay (s)  32.126100
+             Fig 9 Dragonfly+: P50 delay (s)   0.299280
+             Fig 9 Dragonfly+: P97 delay (s)  42.124379
+             Fig 9 Dragonfly+: P99 delay (s)  42.124412
+Fig 9 Dragonfly+: P97 relative to HyperX (%)  31.122025
+  Fig 9 Fat-tree: P97 relative to HyperX (%) 148.130928

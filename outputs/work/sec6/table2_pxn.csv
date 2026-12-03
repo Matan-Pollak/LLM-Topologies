@@ -1,0 +1,13 @@
+workload,topology,unreachable,delta_0,delta_1,delta_2,delta_3
+G13B_SP_tp8_pp2_128gpu_matrix.csv,Fat-tree,0.3010108249,0,0,0,0.6989891751
+G13B_SP_tp8_pp2_128gpu_matrix.csv,Dragonfly+,0.3010108249,0,0.6989891751,0,0
+G13B_SP_tp8_pp2_128gpu_matrix.csv,HyperX,0.3010108249,0,0.6989891751,0,0
+G13B_tp8_pp4_128gpu_matrix.csv,Fat-tree,0.3004377744,0,0,0,0.6995622256
+G13B_tp8_pp4_128gpu_matrix.csv,Dragonfly+,0.3004377744,0,0.6995622256,0,0
+G13B_tp8_pp4_128gpu_matrix.csv,HyperX,0.3004377744,0,0.6995622256,0,0
+G175B_tp8_pp8_128gpu_matrix.csv,Fat-tree,0.4498600871,0,0,0,0.5501399129
+G175B_tp8_pp8_128gpu_matrix.csv,Dragonfly+,0.4498600871,0,0.5501399129,0,0
+G175B_tp8_pp8_128gpu_matrix.csv,HyperX,0.4498600871,0,0.5501399129,0,0
+L65B_tp8_pp4_128gpu_matrix.csv,Fat-tree,0.488433316,0,0,0,0.511566684
+L65B_tp8_pp4_128gpu_matrix.csv,Dragonfly+,0.488433316,0,0.511566684,0,0
+L65B_tp8_pp4_128gpu_matrix.csv,HyperX,0.488433316,0,0.511566684,0,0

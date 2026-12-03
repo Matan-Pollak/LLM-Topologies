@@ -1,0 +1,166 @@
+paper,content,file
+Table 1,link counts and configurations,tables/table1.tex
+Table 1,values,data/table1.csv
+Fig. 4,"hop-distance heatmap, 128 GPUs (fat_tree)",png/fig04_fat_tree_heatmap.png
+Fig. 4,heatmap values (fat_tree),data/fig04_fat_tree_heatmap.csv
+Fig. 4,"hop-distance heatmap, 128 GPUs (dragonflyplus)",png/fig04_dragonflyplus_heatmap.png
+Fig. 4,heatmap values (dragonflyplus),data/fig04_dragonflyplus_heatmap.csv
+Fig. 4,"hop-distance heatmap, 128 GPUs (hyperx)",png/fig04_hyperx_heatmap.png
+Fig. 4,heatmap values (hyperx),data/fig04_hyperx_heatmap.csv
+Fig. 5,"hop-count distribution, 128 GPUs",figures/fig05_hop_distribution.tex
+Fig. 5,pgfplots data,Plots/fig05_hop_distribution.csv
+Fig. 5,PNG,png/fig05_hop_distribution.png
+Fig. 7,"effective hop counts, 1024 GPUs",figures/fig07_hops.tex
+Fig. 7,pgfplots data,Plots/fig07_hops.csv
+Fig. 7,PNG,png/fig07_hops.png
+Fig. 7,"same, share by bytes",data/fig07_hops_by_bytes.csv
+Fig. 8,"edge-load CDF, network links + one link per HBI, mean of the 55 per-workload CDFs, P95-P100 inset",figures/fig08hbi_one_link_per_hbi.tex
+Fig. 8,pgfplots data,Plots/fig08hbi_FatTree.csv
+Fig. 8,pgfplots data,Plots/fig08hbi_FatTree_marks.csv
+Fig. 8,pgfplots data,Plots/fig08hbi_HyperX.csv
+Fig. 8,pgfplots data,Plots/fig08hbi_HyperX_marks.csv
+Fig. 8,pgfplots data,Plots/fig08hbi_DragonflyPlus.csv
+Fig. 8,pgfplots data,Plots/fig08hbi_DragonflyPlus_marks.csv
+Fig. 8,PNG,png/fig08hbi_one_link_per_hbi.png
+Fig. 9,per-pair delay percentiles (seconds),figures/fig09_delay_percentiles.tex
+Fig. 9,pgfplots data,Plots/fig09_delay.csv
+Fig. 9,pgfplots data,Plots/fig09_delay_marks.csv
+Fig. 9,PNG,png/fig09_delay_percentiles.png
+Fig. 8,numbers quoted in the text,data/fig08hbi_numbers.csv
+Fig. 9,numbers quoted in the text,data/fig09_numbers.csv
+Fig. 11,"worst-case hop increase, Fat-tree, 128 GPUs, strict no relay (black: disconnected)",png/fig11_fat_tree_strict_delta.png
+Fig. 11,matrix,data/fig11_fat_tree_strict_delta.csv
+Fig. 12(a),"worst-case hop increase, Fat-tree, total PXN (any GPU may relay)",png/fig12_fat_tree_total_pxn.png
+Fig. 12(a),matrix,data/fig12_fat_tree_total_pxn.csv
+Fig. 12(b),"worst-case hop increase, dragonfly_plus, noit",png/fig12_dragonfly_plus_noit.png
+Fig. 12(b),"matrix, dragonfly_plus, noit",data/fig12_dragonfly_plus_noit.csv
+Fig. 12(c),"worst-case hop increase, hyperx, noit",png/fig12_hyperx_noit.png
+Fig. 12(c),"matrix, hyperx, noit",data/fig12_hyperx_noit.csv
+Fig. 13(a),"avg change in hops, 128 GPUs, Fat-tree total PXN, Dragonfly+ / HyperX noit",figures/fig13a_paper.tex
+Fig. 13(a),pgfplots data,Plots/fig13a_paper.csv
+Fig. 13(a),PNG,png/fig13a_paper.png
+Fig. 13(a),incl. the 0 bar,data/fig13a_paper_with_zero.csv
+Fig. 13(b),"avg change in hops, 1024 GPUs, Fat-tree total PXN, Dragonfly+ / HyperX noit",figures/fig13b_paper.tex
+Fig. 13(b),pgfplots data,Plots/fig13b_paper.csv
+Fig. 13(b),PNG,png/fig13b_paper.png
+Fig. 13(b),incl. the 0 bar,data/fig13b_paper_with_zero.csv
+Table 2,"traffic share of worst-case hop increase, Fat-tree total PXN, Dragonfly+ / HyperX noit",tables/table2_paper.tex
+Table 2,values,data/table2_paper.csv
+Section 6,"numbers quoted in the text, and the checks of s05d",data/sec6_paper_numbers.csv
+"Section 6, other relay rules","as Fig. 11: worst-case hop count (not its increase), Fat-tree, strict no relay",png/fig11_fat_tree_maxfail_norelay.png
+"Section 6, other relay rules",matrix,data/fig11_fat_tree_maxfail_norelay.csv
+"Section 6, other relay rules","as Fig. 12: worst-case hop increase, fat_tree, no GPU relay (noit)",png/fig12_fat_tree_noit.png
+"Section 6, other relay rules","matrix, fat_tree, no GPU relay (noit)",data/fig12_fat_tree_noit.csv
+"Section 6, other relay rules","as Fig. 13(a): avg change in hops, 128 GPUs, no GPU relay (noit)",figures/fig13a_noit.tex
+"Section 6, other relay rules",pgfplots data,Plots/fig13a_noit.csv
+"Section 6, other relay rules",PNG,png/fig13a_noit.png
+"Section 6, other relay rules",incl. the 0 bar,data/fig13a_noit_with_zero.csv
+"Section 6, other relay rules","as Fig. 13(b): avg change in hops, 1024 GPUs, no GPU relay (noit)",figures/fig13b_noit.tex
+"Section 6, other relay rules",pgfplots data,Plots/fig13b_noit.csv
+"Section 6, other relay rules",PNG,png/fig13b_noit.png
+"Section 6, other relay rules",incl. the 0 bar,data/fig13b_noit_with_zero.csv
+"Section 6, other relay rules","as Table 2: traffic share of worst-case hop increase, no GPU relay (noit)",tables/table2_noit.tex
+"Section 6, other relay rules","values, no GPU relay (noit)",data/table2_noit.csv
+"Section 6, other relay rules","as Fig. 12: worst-case hop increase, fat_tree, PXN + noit fallback",png/fig12_fat_tree_pxn_noit.png
+"Section 6, other relay rules","matrix, fat_tree, PXN + noit fallback",data/fig12_fat_tree_pxn_noit.csv
+"Section 6, other relay rules","as Fig. 12: worst-case hop increase, dragonfly_plus, PXN + noit fallback",png/fig12_dragonfly_plus_pxn_noit.png
+"Section 6, other relay rules","matrix, dragonfly_plus, PXN + noit fallback",data/fig12_dragonfly_plus_pxn_noit.csv
+"Section 6, other relay rules","as Fig. 12: worst-case hop increase, hyperx, PXN + noit fallback",png/fig12_hyperx_pxn_noit.png
+"Section 6, other relay rules","matrix, hyperx, PXN + noit fallback",data/fig12_hyperx_pxn_noit.csv
+"Section 6, other relay rules","as Fig. 13(a): avg change in hops, 128 GPUs, PXN + noit fallback",figures/fig13a_pxn_noit.tex
+"Section 6, other relay rules",pgfplots data,Plots/fig13a_pxn_noit.csv
+"Section 6, other relay rules",PNG,png/fig13a_pxn_noit.png
+"Section 6, other relay rules",incl. the 0 bar,data/fig13a_pxn_noit_with_zero.csv
+"Section 6, other relay rules","as Fig. 13(b): avg change in hops, 1024 GPUs, PXN + noit fallback",figures/fig13b_pxn_noit.tex
+"Section 6, other relay rules",pgfplots data,Plots/fig13b_pxn_noit.csv
+"Section 6, other relay rules",PNG,png/fig13b_pxn_noit.png
+"Section 6, other relay rules",incl. the 0 bar,data/fig13b_pxn_noit_with_zero.csv
+"Section 6, other relay rules","as Table 2: traffic share of worst-case hop increase, PXN + noit fallback",tables/table2_pxn_noit.tex
+"Section 6, other relay rules","values, PXN + noit fallback",data/table2_pxn_noit.csv
+"Section 6, other relay rules","as Fig. 12: worst-case hop increase, fat_tree, PXN, sender side",png/fig12_fat_tree_pxn.png
+"Section 6, other relay rules","matrix, fat_tree, PXN, sender side",data/fig12_fat_tree_pxn.csv
+"Section 6, other relay rules","as Fig. 12: worst-case hop increase, dragonfly_plus, PXN, sender side",png/fig12_dragonfly_plus_pxn.png
+"Section 6, other relay rules","matrix, dragonfly_plus, PXN, sender side",data/fig12_dragonfly_plus_pxn.csv
+"Section 6, other relay rules","as Fig. 12: worst-case hop increase, hyperx, PXN, sender side",png/fig12_hyperx_pxn.png
+"Section 6, other relay rules","matrix, hyperx, PXN, sender side",data/fig12_hyperx_pxn.csv
+"Section 6, other relay rules","as Fig. 13(a): avg change in hops, 128 GPUs, PXN, sender side",figures/fig13a_pxn.tex
+"Section 6, other relay rules",pgfplots data,Plots/fig13a_pxn.csv
+"Section 6, other relay rules",PNG,png/fig13a_pxn.png
+"Section 6, other relay rules",incl. the 0 bar,data/fig13a_pxn_with_zero.csv
+"Section 6, other relay rules","as Fig. 13(b): avg change in hops, 1024 GPUs, PXN, sender side",figures/fig13b_pxn.tex
+"Section 6, other relay rules",pgfplots data,Plots/fig13b_pxn.csv
+"Section 6, other relay rules",PNG,png/fig13b_pxn.png
+"Section 6, other relay rules",incl. the 0 bar,data/fig13b_pxn_with_zero.csv
+"Section 6, other relay rules","as Table 2: traffic share of worst-case hop increase, PXN, sender side",tables/table2_pxn.tex
+"Section 6, other relay rules","values, PXN, sender side",data/table2_pxn.csv
+"Section 6, other relay rules",numbers per relay rule,data/sec6_numbers.csv
+Fig. 14,"Appendix A, Fat-tree, single job, per-pair delay percentiles",figures/Fat_Tree_single_delay.tex
+Fig. 14,pgfplots data,Plots/Fat_Tree_single_delay.csv
+Fig. 14,PNG,png/Fat_Tree_single_delay.png
+Fig. 15,"Appendix A, Fat-tree, single job, edge-load CDF",figures/Fat_Tree_single_cdf.tex
+Fig. 15,pgfplots data,Plots/Fat_Tree_single_cdf.csv
+Fig. 15,PNG,png/Fat_Tree_single_cdf.png
+Fig. 16,"Appendix A, Dragonfly+, single job, per-pair delay percentiles",figures/Dragonflyplus_single_delay.tex
+Fig. 16,pgfplots data,Plots/Dragonflyplus_single_delay.csv
+Fig. 16,PNG,png/Dragonflyplus_single_delay.png
+Fig. 17,"Appendix A, Dragonfly+, single job, edge-load CDF",figures/Dragonflyplus_single_cdf.tex
+Fig. 17,pgfplots data,Plots/Dragonflyplus_single_cdf.csv
+Fig. 17,PNG,png/Dragonflyplus_single_cdf.png
+Fig. 18,"Appendix A, HyperX, single job, per-pair delay percentiles",figures/HyperX_single_delay.tex
+Fig. 18,pgfplots data,Plots/HyperX_single_delay.csv
+Fig. 18,PNG,png/HyperX_single_delay.png
+Fig. 19,"Appendix A, HyperX, single job, edge-load CDF",figures/HyperX_single_cdf.tex
+Fig. 19,pgfplots data,Plots/HyperX_single_cdf.csv
+Fig. 19,PNG,png/HyperX_single_cdf.png
+Fig. 20,"Appendix A, Fat-tree, concurrent job, per-pair delay percentiles",figures/Fat_Tree_concurrent_delay.tex
+Fig. 20,pgfplots data,Plots/Fat_Tree_concurrent_delay.csv
+Fig. 20,PNG,png/Fat_Tree_concurrent_delay.png
+Fig. 21,"Appendix A, Fat-tree, concurrent job, edge-load CDF",figures/Fat_Tree_concurrent_cdf.tex
+Fig. 21,pgfplots data,Plots/Fat_Tree_concurrent_cdf.csv
+Fig. 21,PNG,png/Fat_Tree_concurrent_cdf.png
+Fig. 22,"Appendix A, Dragonfly+, concurrent job, per-pair delay percentiles",figures/Dragonflyplus_concurrent_delay.tex
+Fig. 22,pgfplots data,Plots/Dragonflyplus_concurrent_delay.csv
+Fig. 22,PNG,png/Dragonflyplus_concurrent_delay.png
+Fig. 23,"Appendix A, Dragonfly+, concurrent job, edge-load CDF",figures/Dragonflyplus_concurrent_cdf.tex
+Fig. 23,pgfplots data,Plots/Dragonflyplus_concurrent_cdf.csv
+Fig. 23,PNG,png/Dragonflyplus_concurrent_cdf.png
+Fig. 24,"Appendix A, HyperX, concurrent job, per-pair delay percentiles",figures/HyperX_concurrent_delay.tex
+Fig. 24,pgfplots data,Plots/HyperX_concurrent_delay.csv
+Fig. 24,PNG,png/HyperX_concurrent_delay.png
+Fig. 25,"Appendix A, HyperX, concurrent job, edge-load CDF",figures/HyperX_concurrent_cdf.tex
+Fig. 25,pgfplots data,Plots/HyperX_concurrent_cdf.csv
+Fig. 25,PNG,png/HyperX_concurrent_cdf.png
+Fig. 26,"Appendix A, P99 delay bars, single job",figures/tail_latency_bars_single.tex
+Fig. 26,pgfplots data,Plots/tail_latency_bars_single.csv
+Fig. 26,PNG,png/tail_latency_bars_single.png
+Fig. 27,"Appendix A, P99 delay bars, concurrent job",figures/tail_latency_bars_concurrent.tex
+Fig. 27,pgfplots data,Plots/tail_latency_bars_concurrent.csv
+Fig. 27,PNG,png/tail_latency_bars_concurrent.png
+Figs. 14-27,the table every Appendix A figure is drawn from,data/seed_averaged_full.csv
+Fig. 28,"Appendix B, network cost vs n, ports as used (band: transceiver/port price ratio)",figures/fig_cost_vs_n.tex
+Fig. 28,pgfplots data,Plots/fig_cost_vs_n.csv
+Fig. 28,PNG,png/fig_cost_vs_n.png
+Fig. 29,"Appendix B, network cost, ports as used vs rounded to a standard radix",figures/fig_cost_port_charging.tex
+Fig. 29,PNG,png/fig_cost_port_charging.png
+Fig. 30,"Appendix B, static network power vs n",figures/fig_static_power_vs_n.tex
+Fig. 30,pgfplots data,Plots/fig_static_power_vs_n.csv
+Fig. 30,PNG,png/fig_static_power_vs_n.png
+Fig. 31,"Appendix B, traffic energy per workload",figures/fig_traffic_energy.tex
+Fig. 31,pgfplots data,Plots/fig_traffic_energy.csv
+Fig. 31,PNG,png/fig_traffic_energy.png
+Fig. 32,"Appendix B, mean static + traffic energy",figures/fig_energy_static_vs_traffic.tex
+Fig. 32,pgfplots data,Plots/fig_energy_static_vs_traffic.csv
+Fig. 32,PNG,png/fig_energy_static_vs_traffic.png
+Fig. 33,"Appendix B, mean static + traffic energy by TP size",figures/fig_energy_static_vs_traffic_by_tp.tex
+Fig. 33,pgfplots data,Plots/fig_energy_static_vs_traffic_by_tp.csv
+Fig. 33,PNG,png/fig_energy_static_vs_traffic_by_tp.png
+Fig. 34,"Appendix B, mean static + traffic energy, two energy-per-bit values",figures/fig_energy_per_bit_cases.tex
+Fig. 34,pgfplots data,Plots/fig_energy_per_bit_cases.csv
+Fig. 34,PNG,png/fig_energy_per_bit_cases.png
+Fig. 35,"Appendix B, per-workload static vs traffic energy",figures/fig_energy_scatter.tex
+Fig. 35,pgfplots data,Plots/fig_energy_scatter.csv
+Fig. 35,PNG,png/fig_energy_scatter.png
+Table 3,"Appendix B, network cost per n (USD)",tables/table_cost_rows.tex
+Table 4,"Appendix B, static network power per n (kW)",tables/table_static_power_rows.tex
+Table 5,"Appendix B, mean energy per workload at 1024 GPUs",tables/table_energy_summary.tex
+Table 5,energy summary,data/energy_summary_by_topology.csv

@@ -1,0 +1,12 @@
+% Needs \usepackage{pgfplots} \pgfplotsset{compat=1.18} \usepgfplotslibrary{fillbetween}
+\definecolor{mplblue}{HTML}{1F77B4}\definecolor{mplorange}{HTML}{FF7F0E}\definecolor{mplgreen}{HTML}{2CA02C}\definecolor{mplgray}{HTML}{7F7F7F}
+% NOTE: Fat-tree: the paper's instance (512-GPU partitions, 8 rails and 1 spine each, 1 super-spine); HyperX uses per-workload dims (TP/8, PP, DP).
+\begin{tikzpicture}
+\begin{axis}[width=10cm, height=6.5cm, ybar stacked, bar width=18pt, ymin=0,
+  xtick=data, xticklabels from table={fig_energy_static_vs_traffic.csv}{topology},
+  ylabel={Network energy per workload (J)}, ymajorgrids, grid style={dashed, line width=0.25pt},
+  legend pos=north west, legend cell align=left]
+\addplot table[col sep=comma, x=x, y=mean_static_energy_j] {fig_energy_static_vs_traffic.csv}; \addlegendentry{Static}
+\addplot table[col sep=comma, x=x, y=mean_traffic_energy_j] {fig_energy_static_vs_traffic.csv}; \addlegendentry{Traffic}
+\end{axis}
+\end{tikzpicture}

@@ -1,0 +1,77 @@
+{
+  "_comment": "Single source of every unit value used by the power/cost/energy scripts. Edit here, re-run the scripts.",
+
+  "cost": {
+    "_source": "Rail-only (Wang et al., HOTI 2024), footnote 1: 400 Gbps",
+    "price_per_switch_port_usd": 694.0,
+    "price_per_transceiver_usd": 199.0
+  },
+
+  "power": {
+    "_source": "Rail-only (Wang et al., HOTI 2024), footnote 1",
+    "watts_per_switch_port": 18.0,
+    "watts_per_transceiver": 9.0
+  },
+
+  "transceivers_per_link": {
+    "_comment": "2 per link on every network link, GPU-switch links included (Rail-only's convention). HBI links carry none.",
+    "gpu_switch": 2,
+    "switch_switch": 2,
+    "hbi": 0
+  },
+
+  "switch_pricing": {
+    "_comment": "main rows charge used ports; the 'rounded' variant charges each switch as the next standard radix",
+    "standard_radices": [32, 64, 128, 256, 512]
+  },
+
+  "rail_only_baseline": {
+    "_comment": "8 rails (one per GPU index in the 8-GPU HBI domain). One switch per rail while n/8 <= max_radix, else a 2-tier full-bisection Clos per rail built from max_radix switches.",
+    "num_rails": 8,
+    "max_radix": 128
+  },
+
+  "sensitivity": {
+    "_comment": "band edges for the transceiver-price / port-price ratio in the cost sensitivity plot",
+    "price_ratio_low": 0.0,
+    "price_ratio_high": 1.0
+  },
+
+  "traffic_energy": {
+    "_comment": "Default derived from the Rail-only wattages: one hop = 2 switch ports + 2 transceivers = 54 W at 400 Gb/s => 54 / 4e11 = 1.35e-10 J/bit per network hop. HBI hops are not charged.",
+    "energy_per_bit_per_network_hop_joule": 1.35e-10,
+    "energy_per_bit_per_hbi_hop_joule": 0.0,
+    "_comment_cases": "Cases compared by dynamic_energy/run_energy_per_bit_cases.py. One hop = 2 switch ports + 2 transceivers at 400 Gb/s. Only the traffic term changes between cases; static power always uses the 'power' block above.",
+    "cases": [
+      {"name": "Rail-only derived", "joule_per_bit_per_network_hop": 1.35e-10,
+       "source": "Rail-only (Wang et al., HOTI 2024), footnote 1: 18 W per switch port, 9 W per transceiver => (2*18 + 2*9) W / 4e11 b/s"},
+      {"name": "Sirius", "joule_per_bit_per_network_hop": 8.90625e-11,
+       "source": "Sirius (Ballani et al., SIGCOMM 2020), Sec. 6: 64-port 400G switch 500 W, 400G transceiver 10 W => (2*500/64 + 2*10) W / 4e11 b/s"}
+    ]
+  },
+
+  "delay_model": {
+    "_comment": "same values as graph_overload_analyzer.py (paper Sec. 5.4)",
+    "bandwidth_bytes_per_sec": 50e9,
+    "min_capacity_bytes": 3.5e13,
+    "capacity_headroom": 1.5
+  },
+
+  "table1": {
+    "n_values": [64, 128, 256, 512, 1024, 2048, 4096],
+    "hyperx_dims": {
+      "64": [2, 2, 2], "128": [2, 2, 4], "256": [2, 4, 4], "512": [4, 4, 4],
+      "1024": [4, 4, 8], "2048": [4, 8, 8], "4096": [8, 8, 8]
+    },
+    "dragonfly_leaves_per_group": 4,
+    "fat_tree": {
+      "_comment": "p = ceil(n / 512) partitions of r = 8 rails and s = 1 spine, u = 1 super-spine (the paper's Fat-tree, Table 1)",
+      "gpus_per_partition": 512, "r": 8, "s": 1, "u": 1
+    }
+  },
+
+  "simulation": {
+    "world_size": 1024,
+    "exclude_name_substrings": ["tp1-", "tp2-", "tp4-"]
+  }
+}

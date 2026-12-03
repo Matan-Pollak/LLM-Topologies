@@ -1,0 +1,4 @@
+topology,recomputed_vs_stored_table,expected
+Fat Tree,identical,identical
+HyperX,identical,identical
+Dragonfly+,identical,identical

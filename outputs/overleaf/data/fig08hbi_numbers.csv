@@ -1,0 +1,44 @@
+item,value
+Fat-tree: links per workload (network + 128 HBI),2212
+Fat-tree: HBI share of the links (%),5.79
+Fat-tree: idle-link share (%),0.0000
+Fat-tree: P50 load (bytes),1.0759e+09
+Fat-tree: P75 load (bytes),6.05485e+09
+Fat-tree: P90 load (bytes),3.59685e+11
+Fat-tree: P95 load (bytes),1.38017e+12
+Fat-tree: P97 load (bytes),2.58858e+12
+Fat-tree: P99 load (bytes),8.60493e+12
+Fat-tree: max load (bytes),2.88958e+14
+Fat-tree: workloads in which all 128 HBI links are heavier than every network link,19/55
+HyperX: links per workload (network + 128 HBI),3840-10368
+HyperX: HBI share of the links (%),1.23-3.33
+HyperX: idle-link share (%),48.1145
+HyperX: P50 load (bytes),1.15096e+08
+HyperX: P75 load (bytes),1.0719e+09
+HyperX: P90 load (bytes),2.22159e+10
+HyperX: P95 load (bytes),4.33793e+11
+HyperX: P97 load (bytes),1.26148e+12
+HyperX: P99 load (bytes),4.39859e+12
+HyperX: max load (bytes),3.16039e+13
+HyperX: workloads in which all 128 HBI links are heavier than every network link,55/55
+Dragonfly+: links per workload (network + 128 HBI),7168
+Dragonfly+: HBI share of the links (%),1.79
+Dragonfly+: idle-link share (%),51.0308
+Dragonfly+: P50 load (bytes),0
+Dragonfly+: P75 load (bytes),2.04327e+09
+Dragonfly+: P90 load (bytes),8.68447e+10
+Dragonfly+: P95 load (bytes),3.27995e+11
+Dragonfly+: P97 load (bytes),6.34166e+11
+Dragonfly+: P99 load (bytes),2.38421e+12
+Dragonfly+: max load (bytes),3.16039e+13
+Dragonfly+: workloads in which all 128 HBI links are heavier than every network link,55/55
+HyperX - Dragonfly+: largest CDF gap,+6.67 pp at 3.22e+09 B
+HyperX and Dragonfly+ within 1 pp for every load above,1.38e+12 B (HyperX CDF 97.5%)
+heavier of HyperX / Dragonfly+ by percentile range (0.05-percentile grid),P0.05-P48.10 equal; P48.15-P54.40 HyperX; P54.45-P54.45 equal; P54.50-P54.80 HyperX; P54.85-P55.15 equal; P55.20-P55.20 Dragonfly+; P55.25-P55.45 equal; P55.50-P92.65 Dragonfly+; P92.70-P99.95 HyperX; P100.00-P100.00 equal
+0.5-percentile grid: HyperX higher / Dragonfly+ higher / equal (% of percentiles),13.5 / 37.5 / 49.0
+  of which equal because both are idle (load 0),48.0
+Fat-tree strictly the heaviest of the three (0.05-percentile grid),P0.05-P99.90; P100.00-P100.00
+"P90: Fat-tree / HyperX / Dragonfly+ (bytes; ratio FT/HX, FT/DF+)","3.6e+11 / 2.22e+10 / 8.68e+10 (16.19x, 4.14x)"
+"P95: Fat-tree / HyperX / Dragonfly+ (bytes; ratio FT/HX, FT/DF+)","1.38e+12 / 4.34e+11 / 3.28e+11 (3.18x, 4.21x)"
+"P97: Fat-tree / HyperX / Dragonfly+ (bytes; ratio FT/HX, FT/DF+)","2.59e+12 / 1.26e+12 / 6.34e+11 (2.05x, 4.08x)"
+"P99: Fat-tree / HyperX / Dragonfly+ (bytes; ratio FT/HX, FT/DF+)","8.6e+12 / 4.4e+12 / 2.38e+12 (1.96x, 3.61x)"

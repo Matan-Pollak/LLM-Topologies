@@ -1,0 +1,11 @@
+% Traffic energy per matrix window (e_bit x 8 x sum of ECMP link loads), mean over 55 workloads,
+% error bars = min..max.
+% Preamble: see overleaf/README.md (pgfplots, compat=1.18, fillbetween, mpl* colours).
+\begin{tikzpicture}
+\begin{axis}[width=8cm, height=6cm, symbolic x coords={Fat-tree,Dragonfly+,HyperX}, xtick=data,
+  enlarge x limits=0.25, ymode=log, ylabel={Traffic energy per matrix window (kJ)},
+  ymajorgrids, grid style={dashed, line width=0.25pt, gray!40}]
+\addplot[only marks, mark=*, mplblue, error bars/.cd, y dir=both, y explicit, error mark options={rotate=90, mark size=4pt}]
+  table[col sep=comma, x=topology, y=mean_kj, y error plus=err_plus, y error minus=err_minus] {Plots/fig_traffic_energy.csv};
+\end{axis}
+\end{tikzpicture}

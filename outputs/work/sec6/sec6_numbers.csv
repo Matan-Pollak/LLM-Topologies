@@ -1,0 +1,38 @@
+item,value
+"Fig 11: GPU pairs (ordered) disconnected by some single failure, no relay",15360
+Fig 12 Fat-tree noit: max worst-case increase,3.0
+Fig 12 Fat-tree noit: ordered pairs disconnected by some single failure,13440
+Fig 12 Dragonfly+ noit: max worst-case increase,1.0
+Fig 12 Dragonfly+ noit: ordered pairs disconnected by some single failure,0
+Fig 12 HyperX noit: max worst-case increase,2.0
+Fig 12 HyperX noit: ordered pairs disconnected by some single failure,0
+Fig 12 Fat-tree pxn_noit: max worst-case increase,3.0
+Fig 12 Fat-tree pxn_noit: ordered pairs disconnected by some single failure,0
+Fig 12 Dragonfly+ pxn_noit: max worst-case increase,1.0
+Fig 12 Dragonfly+ pxn_noit: ordered pairs disconnected by some single failure,0
+Fig 12 HyperX pxn_noit: max worst-case increase,2.0
+Fig 12 HyperX pxn_noit: ordered pairs disconnected by some single failure,0
+Fig 12 Fat-tree pxn: max worst-case increase,3.0
+Fig 12 Fat-tree pxn: ordered pairs disconnected by some single failure,15360
+Fig 12 Dragonfly+ pxn: max worst-case increase,1.0
+Fig 12 Dragonfly+ pxn: ordered pairs disconnected by some single failure,15360
+Fig 12 HyperX pxn: max worst-case increase,1.0
+Fig 12 HyperX pxn: ordered pairs disconnected by some single failure,15360
+Fig 13(a) Fat-tree noit: % pairs unchanged / unreachable,97.6481 / 1.0807
+Fig 13(a) Dragonfly+ noit: % pairs unchanged / unreachable,99.1617 / 0.0000
+Fig 13(a) HyperX noit: % pairs unchanged / unreachable,98.7718 / 0.0000
+Fig 13(a) Fat-tree pxn_noit: % pairs unchanged / unreachable,98.7288 / 0.0000
+Fig 13(a) Dragonfly+ pxn_noit: % pairs unchanged / unreachable,99.1617 / 0.0000
+Fig 13(a) HyperX pxn_noit: % pairs unchanged / unreachable,98.7718 / 0.0000
+Fig 13(a) Fat-tree pxn: % pairs unchanged / unreachable,98.1885 / 0.6176
+Fig 13(a) Dragonfly+ pxn: % pairs unchanged / unreachable,99.1617 / 0.4073
+Fig 13(a) HyperX pxn: % pairs unchanged / unreachable,98.7718 / 0.5135
+Fig 13(b) Fat-tree noit: % pairs unchanged / unreachable,99.5848 / 0.2448
+Fig 13(b) Dragonfly+ noit: % pairs unchanged / unreachable,99.9454 / 0.0000
+Fig 13(b) HyperX noit: % pairs unchanged / unreachable,99.8944 / 0.0000
+Fig 13(b) Fat-tree pxn_noit: % pairs unchanged / unreachable,99.6585 / 0.1283
+Fig 13(b) Dragonfly+ pxn_noit: % pairs unchanged / unreachable,99.9454 / 0.0000
+Fig 13(b) HyperX pxn_noit: % pairs unchanged / unreachable,99.8944 / 0.0000
+Fig 13(b) Fat-tree pxn: % pairs unchanged / unreachable,99.6217 / 0.2132
+Fig 13(b) Dragonfly+ pxn: % pairs unchanged / unreachable,99.9454 / 0.0272
+Fig 13(b) HyperX pxn: % pairs unchanged / unreachable,99.8944 / 0.0501

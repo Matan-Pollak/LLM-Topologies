@@ -1,0 +1,9 @@
+case,energy_per_bit_per_hop_j,topology,workloads,mean_traffic_energy_j,mean_static_energy_j,mean_total_energy_j,mean_traffic_share,workloads_with_lowest_total_energy,source
+Rail-only derived,1.35e-10,Rail-only,55,146708.2013,,,,,"Rail-only (Wang et al., HOTI 2024), footnote 1: 18 W per switch port, 9 W per transceiver => (2*18 + 2*9) W / 4e11 b/s"
+Rail-only derived,1.35e-10,Fat-tree,55,285794.8872,3016088.211,3301883.098,0.08071806626,46,"Rail-only (Wang et al., HOTI 2024), footnote 1: 18 W per switch port, 9 W per transceiver => (2*18 + 2*9) W / 4e11 b/s"
+Rail-only derived,1.35e-10,Dragonfly+,55,295158.6431,7230571.014,7525729.658,0.03224790832,0,"Rail-only (Wang et al., HOTI 2024), footnote 1: 18 W per switch port, 9 W per transceiver => (2*18 + 2*9) W / 4e11 b/s"
+Rail-only derived,1.35e-10,HyperX,55,220062.302,3504258.919,3724321.221,0.04807992808,9,"Rail-only (Wang et al., HOTI 2024), footnote 1: 18 W per switch port, 9 W per transceiver => (2*18 + 2*9) W / 4e11 b/s"
+Sirius,8.90625e-11,Rail-only,55,96786.6606,,,,,"Sirius (Ballani et al., SIGCOMM 2020), Sec. 6: 64-port 400G switch 500 W, 400G transceiver 10 W => (2*500/64 + 2*10) W / 4e11 b/s"
+Sirius,8.90625e-11,Fat-tree,55,188545.2381,3016088.211,3204633.449,0.05511438475,46,"Sirius (Ballani et al., SIGCOMM 2020), Sec. 6: 64-port 400G switch 500 W, 400G transceiver 10 W => (2*500/64 + 2*10) W / 4e11 b/s"
+Sirius,8.90625e-11,Dragonfly+,55,194722.716,7230571.014,7425293.73,0.02154645131,0,"Sirius (Ballani et al., SIGCOMM 2020), Sec. 6: 64-port 400G switch 500 W, 400G transceiver 10 W => (2*500/64 + 2*10) W / 4e11 b/s"
+Sirius,8.90625e-11,HyperX,55,145179.9909,3504258.919,3649438.91,0.03242701445,9,"Sirius (Ballani et al., SIGCOMM 2020), Sec. 6: 64-port 400G switch 500 W, 400G transceiver 10 W => (2*500/64 + 2*10) W / 4e11 b/s"

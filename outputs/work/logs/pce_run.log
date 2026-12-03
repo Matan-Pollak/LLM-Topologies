@@ -1,0 +1,143 @@
+55 workloads, 8 workers
+done    gpt_13B-world_size1024-tp32-pp2-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (18.4 s)
+done    gpt_13B-world_size1024-tp8-pp2-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (18.6 s)
+done    gpt_13B-world_size1024-tp16-pp2-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (18.9 s)
+done    gpt_13B-world_size1024-tp32-pp8-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (19.6 s)
+done    gpt_13B-world_size1024-tp8-pp4-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (19.7 s)
+done    gpt_13B-world_size1024-tp16-pp8-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (20.1 s)
+done    gpt_13B-world_size1024-tp32-pp4-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (20.0 s)
+done    gpt_13B-world_size1024-tp16-pp4-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (20.5 s)
+done    gpt_175B-world_size1024-tp16-pp8-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (17.6 s)
+done    gpt_175B-world_size1024-tp16-pp4-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (18.4 s)
+done    gpt_13B-world_size1024-tp8-pp8-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (19.2 s)
+done    gpt_175B-world_size1024-tp32-pp2-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (18.4 s)
+done    gpt_175B-world_size1024-tp16-pp2-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (19.8 s)
+done    gpt_175B-world_size1024-tp32-pp8-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (18.4 s)
+done    gpt_175B-world_size1024-tp32-pp4-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (18.4 s)
+done    gpt_175B-world_size1024-tp8-pp2-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (18.8 s)
+done    gpt_175B-world_size1024-tp8-pp8-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (18.0 s)
+done    gpt_22B-world_size1024-tp32-pp4-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (17.7 s)
+done    gpt_22B-world_size1024-tp32-pp2-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (17.8 s)
+done    gpt_22B-world_size1024-tp16-pp4-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (18.5 s)
+done    gpt_175B-world_size1024-tp8-pp4-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (19.6 s)
+done    gpt_22B-world_size1024-tp16-pp8-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (19.5 s)
+done    gpt_22B-world_size1024-tp32-pp8-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (18.9 s)
+done    gpt_22B-world_size1024-tp16-pp2-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (20.5 s)
+done    gpt_22B-world_size1024-tp8-pp8-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (18.9 s)
+done    gpt_22B-world_size1024-tp8-pp4-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (19.3 s)
+done    gpt_22B-world_size1024-tp8-pp8-ep1-gbs8192-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (18.8 s)
+done    gpt_7B-world_size1024-tp16-pp2-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (18.9 s)
+done    gpt_22B-world_size1024-tp8-pp2-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (20.9 s)
+done    gpt_7B-world_size1024-tp16-pp4-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (18.8 s)
+done    gpt_7B-world_size1024-tp32-pp2-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (18.8 s)
+done    gpt_7B-world_size1024-tp16-pp8-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (19.4 s)
+done    gpt_7B-world_size1024-tp32-pp4-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (17.0 s)
+done    gpt_7B-world_size1024-tp32-pp8-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (17.3 s)
+done    llama_405B-world_size1024-tp16-pp2-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-True  (17.6 s)
+done    gpt_7B-world_size1024-tp8-pp8-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (18.1 s)
+done    llama_405B-world_size1024-tp16-pp4-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-True  (17.5 s)
+done    gpt_7B-world_size1024-tp8-pp4-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (18.8 s)
+done    llama_405B-world_size1024-tp16-pp8-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-True  (17.9 s)
+done    gpt_7B-world_size1024-tp8-pp2-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False  (19.8 s)
+done    llama_405B-world_size1024-tp32-pp2-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-True  (18.5 s)
+done    llama_405B-world_size1024-tp32-pp4-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-True  (18.3 s)
+done    llama_405B-world_size1024-tp32-pp8-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-True  (18.0 s)
+done    llama_405B-world_size1024-tp8-pp8-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-True  (18.2 s)
+done    llama_405B-world_size1024-tp8-pp4-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-True  (18.8 s)
+done    llama_405B-world_size1024-tp8-pp2-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-True  (19.2 s)
+done    llama_65B-world_size1024-tp16-pp4-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-True  (18.3 s)
+done    llama_65B-world_size1024-tp16-pp2-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-True  (18.7 s)
+done    llama_65B-world_size1024-tp16-pp8-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-True  (16.7 s)
+done    llama_65B-world_size1024-tp32-pp2-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-True  (16.5 s)
+done    llama_65B-world_size1024-tp8-pp8-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-True  (14.9 s)
+done    llama_65B-world_size1024-tp8-pp2-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-True  (15.9 s)
+done    llama_65B-world_size1024-tp32-pp4-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-True  (17.2 s)
+done    llama_65B-world_size1024-tp32-pp8-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-True  (16.6 s)
+done    llama_65B-world_size1024-tp8-pp4-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-True  (17.1 s)
+--- cost/run_cost.py
+n           64    128   256   512   1024  2048  4096
+topology                                            
+Rail-only   1.00  1.00  1.00  1.00  1.00  1.00  1.00
+Fat-tree    1.23  1.11  1.06  1.03  1.03  0.39  0.39
+Dragonfly+  1.92  2.12  2.53  3.35  4.99  3.13  5.62
+HyperX      1.31  1.51  1.72  1.92  2.33  1.04  1.19
+  saved cost/fig_cost_price_ratio_band.png + .csv + _example.tex
+  saved cost/fig_cost_price_ratio_band_VARIANT_single_switch_rails.png + .csv + _example.tex
+  saved cost/fig_cost_port_charging_mode.png + .csv
+done -> /home/user/LLM-Topologies/outputs/work/power_cost_energy/raw/cost
+--- static_power/run_static_power.py
+n           64    128   256   512   1024  2048  4096
+topology                                            
+Rail-only   1.00  1.00  1.00  1.00  1.00  1.00  1.00
+Fat-tree    1.21  1.11  1.05  1.03  1.03  0.41  0.41
+Dragonfly+  1.84  2.03  2.41  3.16  4.66  3.06  5.46
+HyperX      1.28  1.47  1.66  1.84  2.22  1.04  1.19
+  saved static_power/fig_static_power_vs_n.png + .csv + _example.tex
+  saved static_power/fig_static_power_vs_n_VARIANT_single_switch_rails.png + .csv + _example.tex
+            workloads      mean_j    min_j        max_j       std_j  mean_rel_rail_only  min_rel_rail_only  max_rel_rail_only
+topology                                                                                                                     
+Rail-only          55  146708.201  316.274  1273983.927  232475.216               1.000              1.000              1.000
+Fat-tree           55  285794.887  353.383  2522839.481  460942.859               1.661              1.006              1.996
+Dragonfly+         55  295158.643  720.787  2560828.909  467097.266               2.062              2.002              2.279
+HyperX             55  220062.302  474.411  1910975.891  348712.825               1.500              1.500              1.500
+  saved static_power/fig_traffic_energy_by_topology.png + .csv + _example.tex
+done -> /home/user/LLM-Topologies/outputs/work/power_cost_energy/raw/static_power
+--- dynamic_energy/run_dynamic_energy.py
+topology                                   Fat-tree  Dragonfly+    HyperX
+workloads                                        55          55        55
+mean_static_power_w                       3.784e+04   1.716e+05 1.257e+05
+mean_completion_time_s                        79.71       42.12     32.13
+mean_static_energy_j                      3.016e+06   7.231e+06 3.504e+06
+mean_traffic_energy_j                     2.858e+05   2.952e+05 2.201e+05
+mean_total_energy_j                       3.302e+06   7.526e+06 3.724e+06
+mean_traffic_share                          0.08072     0.03225   0.04808
+mean_static_energy_j_table_instance_power 3.016e+06   7.231e+06 2.628e+06
+mean_traffic_energy_TP_j                  2.778e+05   2.778e+05 2.084e+05
+mean_traffic_energy_DP_j                      7,580   1.679e+04 1.137e+04
+mean_traffic_energy_PP_j                      139.5       192.6     115.6
+min_static_energy_j                       2.162e+04   9.809e+04 6.452e+04
+max_static_energy_j                        2.74e+07   6.241e+07 2.807e+07
+min_traffic_energy_j                          353.4       720.8     474.4
+max_traffic_energy_j                      2.523e+06   2.561e+06 1.911e+06
+min_total_energy_j                        2.198e+04   9.881e+04 6.499e+04
+max_total_energy_j                        2.993e+07   6.497e+07 2.998e+07
+static_power_w_min                        3.784e+04   1.716e+05 8.179e+04
+static_power_w_max                        3.784e+04   1.716e+05  2.58e+05
+workloads_with_lowest_total_energy               46           0         9
+  saved dynamic_energy/fig_energy_static_vs_traffic.png + .csv + _example.tex
+  saved dynamic_energy/fig_energy_scatter_per_workload.png + .csv
+            TP_mean_j  DP_mean_j  PP_mean_j  sum_of_phases_mean_j  total_matrix_mean_j
+topology                                                                              
+Fat-tree    2.778e+05      7,580      139.5             2.855e+05            2.858e+05
+Dragonfly+  2.778e+05  1.679e+04      192.6             2.948e+05            2.952e+05
+HyperX      2.084e+05  1.137e+04      115.6             2.198e+05            2.201e+05
+done -> /home/user/LLM-Topologies/outputs/work/power_cost_energy/raw/dynamic_energy
+--- dynamic_energy/run_energy_by_tp.py
+  topology group  workloads  mean_static_power_w  mean_completion_time_s  mean_static_energy_j  mean_traffic_energy_j  mean_total_energy_j  mean_traffic_share  workloads_with_lowest_total_energy
+  Fat-tree  TP=8         19            3.784e+04                   4.855             1.837e+05              1.289e+04            1.966e+05             0.03975                                  19
+  Fat-tree TP=16         18            3.784e+04                   75.86              2.87e+06               2.85e+05            3.155e+06              0.1101                                  16
+  Fat-tree TP=32         18            3.784e+04                   162.6             6.152e+06              5.747e+05            6.727e+06             0.09462                                  11
+  Fat-tree   All         55            3.784e+04                   79.71             3.016e+06              2.858e+05            3.302e+06             0.08072                                  46
+Dragonfly+  TP=8         19            1.716e+05                   4.855             8.333e+05              2.709e+04            8.604e+05              0.0188                                   0
+Dragonfly+ TP=16         18            1.716e+05                   40.46             6.945e+06              2.934e+05            7.239e+06             0.03981                                   0
+Dragonfly+ TP=32         18            1.716e+05                   83.13             1.427e+07              5.798e+05            1.485e+07             0.03888                                   0
+Dragonfly+   All         55            1.716e+05                   42.12             7.231e+06              2.952e+05            7.526e+06             0.03225                                   0
+    HyperX  TP=8         19            1.718e+05                   4.855             9.741e+05              1.906e+04            9.932e+05             0.01241                                   0
+    HyperX TP=16         18             1.14e+05                   30.46             3.856e+06              2.188e+05            4.074e+06             0.06089                                   2
+    HyperX TP=32         18             8.87e+04                   62.58             5.824e+06              4.335e+05            6.257e+06             0.07293                                   7
+    HyperX   All         55            1.257e+05                   32.13             3.504e+06              2.201e+05            3.724e+06             0.04808                                   9
+  saved dynamic_energy/fig_energy_static_vs_traffic_by_tp.png + .csv + _example.tex
+  saved dynamic_energy/fig_energy_static_vs_traffic_by_tp_grouped_by_tp.png + .csv + _example.tex
+done -> /home/user/LLM-Topologies/outputs/work/power_cost_energy/raw/dynamic_energy
+--- dynamic_energy/run_energy_per_bit_cases.py
+             case  energy_per_bit_per_hop_j   topology  mean_traffic_energy_j  mean_static_energy_j  mean_total_energy_j  mean_traffic_share  workloads_with_lowest_total_energy
+Rail-only derived                  1.35e-10  Rail-only              1.467e+05                   NaN                  NaN                 NaN                                 NaN
+Rail-only derived                  1.35e-10   Fat-tree              2.858e+05             3.016e+06            3.302e+06             0.08072                                  46
+Rail-only derived                  1.35e-10 Dragonfly+              2.952e+05             7.231e+06            7.526e+06             0.03225                                   0
+Rail-only derived                  1.35e-10     HyperX              2.201e+05             3.504e+06            3.724e+06             0.04808                                   9
+           Sirius                 8.906e-11  Rail-only              9.679e+04                   NaN                  NaN                 NaN                                 NaN
+           Sirius                 8.906e-11   Fat-tree              1.885e+05             3.016e+06            3.205e+06             0.05511                                  46
+           Sirius                 8.906e-11 Dragonfly+              1.947e+05             7.231e+06            7.425e+06             0.02155                                   0
+           Sirius                 8.906e-11     HyperX              1.452e+05             3.504e+06            3.649e+06             0.03243                                   9
+  saved dynamic_energy/fig_energy_per_bit_cases.png + .csv
+done -> /home/user/LLM-Topologies/outputs/work/power_cost_energy/raw/dynamic_energy

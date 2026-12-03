@@ -1,0 +1,4 @@
+x,topology,mean_static_energy_j,mean_traffic_energy_j_Railonlyderived,mean_total_energy_j_Railonlyderived,mean_traffic_share_Railonlyderived,mean_traffic_energy_j_Sirius,mean_total_energy_j_Sirius,mean_traffic_share_Sirius
+0,Fat-tree,3016088.211,285794.8872,3301883.098,0.08071806626,188545.2381,3204633.449,0.05511438475
+1,Dragonfly+,7230571.014,295158.6431,7525729.658,0.03224790832,194722.716,7425293.73,0.02154645131
+2,HyperX,3504258.919,220062.302,3724321.221,0.04807992808,145179.9909,3649438.91,0.03242701445

@@ -1,0 +1,26 @@
+% Needs \usepackage{pgfplots} \pgfplotsset{compat=1.18} \usepgfplotslibrary{fillbetween}
+\definecolor{mplblue}{HTML}{1F77B4}\definecolor{mplorange}{HTML}{FF7F0E}\definecolor{mplgreen}{HTML}{2CA02C}\definecolor{mplgray}{HTML}{7F7F7F}
+\begin{tikzpicture}
+\begin{axis}[width=12cm, height=6.5cm, xmode=log, log basis x=2, ymode=log,
+  xtick={64,128,256,512,1024,2048,4096}, xticklabels={64,128,256,512,1024,2048,4096},
+  ytick={0.75,1,1.5,2,3,5,8,12,16}, yticklabels={0.75,1,1.5,2,3,5,8,12,16},
+  xlabel={Number of GPUs}, ylabel={Network cost relative to Rail-only},
+  grid=both, grid style={dashed, line width=0.25pt}, legend pos=north west, legend cell align=left]
+\addplot[name path=Fattreelo, draw=none, forget plot] table[col sep=comma, x=n, y=Fattree_ratio_low] {fig_cost_price_ratio_band_VARIANT_single_switch_rails.csv};
+\addplot[name path=Fattreehi, draw=none, forget plot] table[col sep=comma, x=n, y=Fattree_ratio_high] {fig_cost_price_ratio_band_VARIANT_single_switch_rails.csv};
+\addplot[mplblue, opacity=0.2, forget plot] fill between[of=Fattreelo and Fattreehi];
+\addplot[mplblue, thick, mark=*] table[col sep=comma, x=n, y=Fattree_mid] {fig_cost_price_ratio_band_VARIANT_single_switch_rails.csv};
+\addlegendentry{Fat-tree}
+\addplot[name path=DragonflyPluslo, draw=none, forget plot] table[col sep=comma, x=n, y=DragonflyPlus_ratio_low] {fig_cost_price_ratio_band_VARIANT_single_switch_rails.csv};
+\addplot[name path=DragonflyPlushi, draw=none, forget plot] table[col sep=comma, x=n, y=DragonflyPlus_ratio_high] {fig_cost_price_ratio_band_VARIANT_single_switch_rails.csv};
+\addplot[mplgreen, opacity=0.2, forget plot] fill between[of=DragonflyPluslo and DragonflyPlushi];
+\addplot[mplgreen, thick, mark=triangle*] table[col sep=comma, x=n, y=DragonflyPlus_mid] {fig_cost_price_ratio_band_VARIANT_single_switch_rails.csv};
+\addlegendentry{Dragonfly+}
+\addplot[name path=HyperXlo, draw=none, forget plot] table[col sep=comma, x=n, y=HyperX_ratio_low] {fig_cost_price_ratio_band_VARIANT_single_switch_rails.csv};
+\addplot[name path=HyperXhi, draw=none, forget plot] table[col sep=comma, x=n, y=HyperX_ratio_high] {fig_cost_price_ratio_band_VARIANT_single_switch_rails.csv};
+\addplot[mplorange, opacity=0.2, forget plot] fill between[of=HyperXlo and HyperXhi];
+\addplot[mplorange, thick, mark=square*] table[col sep=comma, x=n, y=HyperX_mid] {fig_cost_price_ratio_band_VARIANT_single_switch_rails.csv};
+\addlegendentry{HyperX}
+\addplot[mplgray, dashed, domain=64:4096] {1}; \addlegendentry{Rail-only}
+\end{axis}
+\end{tikzpicture}

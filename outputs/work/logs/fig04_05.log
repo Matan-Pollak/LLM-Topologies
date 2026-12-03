@@ -1,0 +1,7 @@
+hops  Fat-tree  Dragonfly+  HyperX
+   1      5.51        5.51    5.51
+   2     11.81        0.00    0.00
+   3      0.00        0.00   31.50
+   4     82.68       18.90   44.09
+   5      0.00       75.59   18.90
+[{'check': 'Fat-tree heatmap (graph BFS) == stored fat_tree_heatmap.csv', 'passed': True}, {'check': 'Fat-tree heatmap (graph BFS) == analytic Fat_Tree_latency', 'passed': True}, {'check': 'Dragonfly+ heatmap (analytic code) == stored DragonFly+_heatmap.csv', 'passed': True}, {'check': 'HyperX heatmap (analytic code) == stored HyperX_heatmap.csv', 'passed': True}]

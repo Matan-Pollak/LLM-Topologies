@@ -1,0 +1,18 @@
+% Fig. 13(b) as in the paper - 1024 GPUs: Fat-tree under total PXN, Dragonfly+ and HyperX
+% under noit. y = % of ordered GPU pairs, averaged over all single-link failures (the paper plots the
+% same values as fractions); the 0 bar is dropped (see fig13b_paper_with_zero.csv).
+% Preamble: see overleaf/README.md (pgfplots, compat=1.18, fillbetween, mpl* colours).
+\begin{tikzpicture}
+\begin{axis}[
+  width=7cm, height=5cm, ybar, bar width=6pt,
+  symbolic x coords={unreach.,-1,+1,+2,+3}, xtick=data, enlarge x limits=0.15,
+  ymin=0, xlabel={change in hop count}, ylabel={percentage of node pairs (\%)},
+  ymajorgrids, grid style={dashed, line width=0.25pt, gray!40},
+  scaled y ticks=false, y tick label style={/pgf/number format/fixed},
+  legend style={at={(0.5,1.03)}, anchor=south, legend columns=-1, font=\scriptsize, /tikz/every even column/.append style={column sep=6pt}}, legend cell align=left,
+]
+\addplot[ybar, draw=blue, fill=blue!30] table[col sep=comma, x=change, y=Fat-tree] {Plots/fig13b_paper.csv}; \addlegendentry{Fat-tree}
+\addplot[ybar, draw=red, fill=red!30] table[col sep=comma, x=change, y=Dragonfly+] {Plots/fig13b_paper.csv}; \addlegendentry{Dragonfly+}
+\addplot[ybar, draw=brown, fill=brown!30] table[col sep=comma, x=change, y=HyperX] {Plots/fig13b_paper.csv}; \addlegendentry{HyperX}
+\end{axis}
+\end{tikzpicture}

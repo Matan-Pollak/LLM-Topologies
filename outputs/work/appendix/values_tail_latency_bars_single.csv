@@ -1,0 +1,13 @@
+scheme,topology,p99_delay_ms,p99_delay_std_ms,hops
+near,Fat Tree,1484.4,0.0,1.0
+far,Fat Tree,2968.8,0.0,2.0
+dispersed,Fat Tree,5937.7,0.0,4.0
+random,Fat Tree,5937.7,0.0,4.0
+near,HyperX,1484.4,0.0,1.0
+far,HyperX,4453.3,0.0,3.0
+dispersed,HyperX,4453.3,0.0,3.0
+random,HyperX,5937.7,0.0,4.0
+near,Dragonfly+,1484.4,0.0,1.0
+far,Dragonfly+,5937.7,0.0,4.0
+dispersed,Dragonfly+,5937.7,0.0,4.0
+random,Dragonfly+,7422.1,0.0,5.0

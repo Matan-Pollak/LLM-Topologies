@@ -1,0 +1,5 @@
+check,passed
+Fat-tree heatmap (graph BFS) == stored fat_tree_heatmap.csv,True
+Fat-tree heatmap (graph BFS) == analytic Fat_Tree_latency,True
+Dragonfly+ heatmap (analytic code) == stored DragonFly+_heatmap.csv,True
+HyperX heatmap (analytic code) == stored HyperX_heatmap.csv,True

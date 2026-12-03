@@ -1,0 +1,22 @@
+% Network cost rows for Table 1 (Rail-only eq. 4, $694/port, $199/transceiver,
+% used ports, 2 transceivers per network link). Columns: n = 64, 128, 256, 512, 1024, 2048, 4096
+
+% --- Rail-only baseline A: built from radix-128 switches (2-tier rails above 1024 GPUs)
+Cost (k\$) & 70 & 140 & 280 & 559 & 1,118 & 5,894 & 11,788 \\
+% --- Rail-only baseline B: one switch per rail (no radix cap)
+Cost (k\$) & 70 & 140 & 280 & 559 & 1,118 & 2,236 & 4,473 \\
+
+% --- Fat-tree
+Cost (k\$) & 86 & 156 & 296 & 575 & 1,150 & 2,301 & 4,601 \\
+Cost / Rail-only (radix-128 switches) & 1.23 & 1.11 & 1.06 & 1.03 & 1.03 & 0.39 & 0.39 \\
+Cost / Rail-only (one switch per rail) & 1.23 & 1.11 & 1.06 & 1.03 & 1.03 & 1.03 & 1.03 \\
+
+% --- Dragonfly+
+Cost (k\$) & 134 & 297 & 708 & 1,874 & 5,576 & 18,468 & 66,197 \\
+Cost / Rail-only (radix-128 switches) & 1.92 & 2.12 & 2.53 & 3.35 & 4.99 & 3.13 & 5.62 \\
+Cost / Rail-only (one switch per rail) & 1.92 & 2.12 & 2.53 & 3.35 & 4.99 & 8.26 & 14.80 \\
+
+% --- HyperX
+Cost (k\$) & 91 & 211 & 480 & 1,073 & 2,604 & 6,123 & 14,074 \\
+Cost / Rail-only (radix-128 switches) & 1.31 & 1.51 & 1.72 & 1.92 & 2.33 & 1.04 & 1.19 \\
+Cost / Rail-only (one switch per rail) & 1.31 & 1.51 & 1.72 & 1.92 & 2.33 & 2.74 & 3.15 \\

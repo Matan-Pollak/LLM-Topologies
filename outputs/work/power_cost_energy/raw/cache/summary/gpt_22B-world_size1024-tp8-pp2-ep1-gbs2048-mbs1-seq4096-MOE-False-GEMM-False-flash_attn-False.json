@@ -1,0 +1,143 @@
+{
+ "workload": "gpt_22B-world_size1024-tp8-pp2-ep1-gbs2048-mbs1-seq4096-MOE-False-GEMM-False-flash_attn-False",
+ "engine": "fast",
+ "capacity_bytes": 35000000000000.0,
+ "topologies": {
+  "Fat-tree": {
+   "config": "{'p': 2, 'r': 8, 's': 1, 'u': 1}",
+   "switches": 19,
+   "ports_used": 1060,
+   "ports_rounded": 2144,
+   "max_radix_needed": 65,
+   "links_gpu_sw": 1024,
+   "links_sw_sw": 18,
+   "transceivers": 2084,
+   "network_byte_hops": 6289014915072.0,
+   "hbi_byte_hops": 163063265230848.0,
+   "max_link_load": 159241469952.0,
+   "loaded_links": 3108,
+   "delay_pcts_s": {
+    "p50": 0.11680243680418755,
+    "p90": 3.199385824802432,
+    "p95": 3.199385824802432,
+    "p97": 3.199385824802432,
+    "p99": 3.199385824802432,
+    "p100": 3.199385824802432
+   },
+   "active_pairs": 3072,
+   "phases": {
+    "Total": {
+     "bytes": 166104693473280.0,
+     "hbi_byte_hops": 163063265230848.0,
+     "network_byte_hops": 6289014915072.0
+    },
+    "TP": {
+     "bytes": 163063265230848.0,
+     "hbi_byte_hops": 163063265230848.0,
+     "network_byte_hops": 0.0
+    },
+    "DP": {
+     "bytes": 2989888634880.0,
+     "hbi_byte_hops": 0.0,
+     "network_byte_hops": 5979777269760.0
+    },
+    "PP": {
+     "bytes": 25769803776.0,
+     "hbi_byte_hops": 0.0,
+     "network_byte_hops": 154618822656.0
+    }
+   }
+  },
+  "HyperX": {
+   "config": "(1, 2, 64)",
+   "switches": 128,
+   "ports_used": 9216,
+   "ports_rounded": 16384,
+   "max_radix_needed": 72,
+   "links_gpu_sw": 1024,
+   "links_sw_sw": 4096,
+   "transceivers": 10240,
+   "network_byte_hops": 9124284727296.0,
+   "hbi_byte_hops": 163063265230848.0,
+   "max_link_load": 159241469952.0,
+   "loaded_links": 3328,
+   "delay_pcts_s": {
+    "p50": 0.17523769807104872,
+    "p90": 3.199385824802432,
+    "p95": 3.199385824802432,
+    "p97": 3.199385824802432,
+    "p99": 3.199385824802432,
+    "p100": 3.199385824802432
+   },
+   "active_pairs": 3072,
+   "phases": {
+    "Total": {
+     "bytes": 166104693473280.0,
+     "hbi_byte_hops": 163063265230848.0,
+     "network_byte_hops": 9124284727296.0
+    },
+    "TP": {
+     "bytes": 163063265230848.0,
+     "hbi_byte_hops": 163063265230848.0,
+     "network_byte_hops": 0.0
+    },
+    "DP": {
+     "bytes": 2989888634880.0,
+     "hbi_byte_hops": 0.0,
+     "network_byte_hops": 8969665904640.0
+    },
+    "PP": {
+     "bytes": 25769803776.0,
+     "hbi_byte_hops": 0.0,
+     "network_byte_hops": 77309411328.0
+    }
+   }
+  },
+  "Dragonfly+": {
+   "config": "{'num_groups': 32, 'group_size': 8, 'leaves_per_group': 4, 'spines_per_group': 4, 'gpus_per_leaf': 8, 'router_ports': 256}",
+   "switches": 256,
+   "ports_used": 6016,
+   "ports_rounded": 12288,
+   "max_radix_needed": 35,
+   "links_gpu_sw": 1024,
+   "links_sw_sw": 2496,
+   "transceivers": 7040,
+   "network_byte_hops": 12964724736000.0,
+   "hbi_byte_hops": 163063265230848.0,
+   "max_link_load": 159241469952.0,
+   "loaded_links": 4352,
+   "delay_pcts_s": {
+    "p50": 0.23361478729513888,
+    "p90": 3.199385824802432,
+    "p95": 3.199385824802432,
+    "p97": 3.199385824802432,
+    "p99": 3.199385824802432,
+    "p100": 3.199385824802432
+   },
+   "active_pairs": 3072,
+   "phases": {
+    "Total": {
+     "bytes": 166104693473280.0,
+     "hbi_byte_hops": 163063265230848.0,
+     "network_byte_hops": 12964724736000.0
+    },
+    "TP": {
+     "bytes": 163063265230848.0,
+     "hbi_byte_hops": 163063265230848.0,
+     "network_byte_hops": 0.0
+    },
+    "DP": {
+     "bytes": 2989888634880.0,
+     "hbi_byte_hops": 0.0,
+     "network_byte_hops": 12707026698240.0
+    },
+    "PP": {
+     "bytes": 25769803776.0,
+     "hbi_byte_hops": 0.0,
+     "network_byte_hops": 128849018880.0
+    }
+   }
+  }
+ },
+ "seconds": 20.9
+}

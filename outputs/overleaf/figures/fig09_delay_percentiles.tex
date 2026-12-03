@@ -1,0 +1,18 @@
+% Fig. 9 - per-GPU-pair delay percentiles, 1024 GPUs, averaged over 55 workloads.
+% Delay in seconds.
+% Preamble: see overleaf/README.md (pgfplots, compat=1.18, fillbetween, mpl* colours).
+\begin{tikzpicture}
+\begin{axis}[width=14cm, height=6cm, xmode=log, ymin=0, ymax=100, ytick distance=10,
+  enlarge y limits={upper, value=0.04}, xlabel={Delay (s)}, ylabel={Percentile (\%)},
+  grid=both, grid style={dashed, line width=0.25pt}, legend pos=south east, legend cell align=left]
+\addlegendimage{mplblue, thick, mark=*} \addlegendentry{Fat-tree}
+\addplot[mplblue, thick, forget plot] table[col sep=comma, x=FatTree_s, y=percentile] {Plots/fig09_delay.csv};
+\addplot[only marks, mark=*, mplblue, forget plot] table[col sep=comma, x=FatTree_s, y=percentile] {Plots/fig09_delay_marks.csv};
+\addlegendimage{mplorange, thick, mark=square*} \addlegendentry{HyperX}
+\addplot[mplorange, thick, forget plot] table[col sep=comma, x=HyperX_s, y=percentile] {Plots/fig09_delay.csv};
+\addplot[only marks, mark=square*, mplorange, forget plot] table[col sep=comma, x=HyperX_s, y=percentile] {Plots/fig09_delay_marks.csv};
+\addlegendimage{mplgreen, thick, mark=triangle*} \addlegendentry{Dragonfly+}
+\addplot[mplgreen, thick, forget plot] table[col sep=comma, x=DragonflyPlus_s, y=percentile] {Plots/fig09_delay.csv};
+\addplot[only marks, mark=triangle*, mplgreen, forget plot] table[col sep=comma, x=DragonflyPlus_s, y=percentile] {Plots/fig09_delay_marks.csv};
+\end{axis}
+\end{tikzpicture}

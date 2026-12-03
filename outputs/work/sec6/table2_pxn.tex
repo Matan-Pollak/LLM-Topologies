@@ -1,0 +1,12 @@
+% Table 2 rows, rule: PXN (sender side).
+% Cell = traffic share at worst-case hop increase (1, 2, 3); extra categories are listed when nonzero.
+\begin{tabular}{l|ccc}
+\hline
+ & Fat-tree & Dragonfly+ & HyperX \\
+\hline
+GPT 13B, $PP=2$ & (0, 0, 0.698); unreach.: 0.301 & (0.698, 0, 0); unreach.: 0.301 & (0.698, 0, 0); unreach.: 0.301 \\
+GPT 13B, $PP=4$ & (0, 0, 0.699); unreach.: 0.3 & (0.699, 0, 0); unreach.: 0.3 & (0.699, 0, 0); unreach.: 0.3 \\
+GPT 175B, $PP=8$ & (0, 0, 0.55); unreach.: 0.449 & (0.55, 0, 0); unreach.: 0.449 & (0.55, 0, 0); unreach.: 0.449 \\
+Llama 65B, $PP=4$ & (0, 0, 0.511); unreach.: 0.488 & (0.511, 0, 0); unreach.: 0.488 & (0.511, 0, 0); unreach.: 0.488 \\
+\hline
+\end{tabular}

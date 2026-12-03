@@ -1,0 +1,44 @@
+% Needs in the preamble:
+%   \usepackage{pgfplots} \pgfplotsset{compat=1.18} \usepgfplotslibrary{fillbetween}
+%   \definecolor{mplblue}{HTML}{1F77B4}\definecolor{mplorange}{HTML}{FF7F0E}\definecolor{mplgreen}{HTML}{2CA02C}
+%   \definecolor{mplred}{HTML}{D62728}\definecolor{mplpurple}{HTML}{9467BD}
+% CSVs are expected in Plots/.
+% Dragonflyplus_single_delay (seed_average.py). Columns: percentile, one column per
+% reference placement, random_mean / random_std (20 seeds), band_lower / band_upper (+/-1 std, as plotted).
+% Units: ms (delay = bytes x hops / 50 GB/s, x1000).
+% The zoom inset is marked by a grey source box.
+\begin{tikzpicture}
+\begin{axis}[
+  name=main, scale only axis, width=11.0cm, height=6.6cm,
+  xmode=log, ymin=-1, ymax=101, ytick={0,10,20,30,40,50,60,70,80,90,100},
+  xlabel={Delay (ms)}, ylabel={CDF (\%)},
+  title={Dragonfly+ - single delay percentiles (random averaged)},
+  grid=both, grid style={dashed, line width=0.25pt, gray!40},
+  legend cell align=left, legend style={font=\footnotesize, at={(1.02,0.32)}, anchor=north west},
+]
+\addplot[mplpurple, line width=1.2pt, mark=triangle*, mark repeat=2, mark size=2.4pt, mark options={solid, draw=white, line width=0.3pt, fill=mplpurple}] table[col sep=comma, x=dispersed, y=percentile] {Plots/Dragonflyplus_single_delay.csv}; \addlegendentry{dispersed}
+\addplot[mplgreen, line width=1.2pt, mark=square*, mark repeat=2, mark size=2.4pt, mark options={solid, draw=white, line width=0.3pt, fill=mplgreen}] table[col sep=comma, x=far, y=percentile] {Plots/Dragonflyplus_single_delay.csv}; \addlegendentry{far}
+\addplot[mplblue, line width=1.2pt, mark=*, mark repeat=2, mark size=2.4pt, mark options={solid, draw=white, line width=0.3pt, fill=mplblue}] table[col sep=comma, x=near, y=percentile] {Plots/Dragonflyplus_single_delay.csv}; \addlegendentry{near}
+\addplot[draw=none, name path=lo, forget plot] table[col sep=comma, x=band_lower, y=percentile] {Plots/Dragonflyplus_single_delay.csv};
+\addplot[draw=none, name path=hi, forget plot] table[col sep=comma, x=band_upper, y=percentile] {Plots/Dragonflyplus_single_delay.csv};
+\addplot[fill=mplred, fill opacity=0.22, draw=none] fill between[of=lo and hi]; \addlegendentry{std}
+\addplot[mplred, line width=1.2pt, mark=diamond*, mark repeat=2, mark size=2.4pt, mark options={solid, draw=white, line width=0.3pt, fill=mplred}] table[col sep=comma, x=random_mean, y=percentile] {Plots/Dragonflyplus_single_delay.csv}; \addlegendentry{random (mean)}
+\draw[gray] (axis cs:1039.09,95) rectangle (axis cs:11133.1,100.3);
+\end{axis}
+\begin{axis}[
+  name=inset, scale only axis, width=2.860cm, height=2.640cm,
+  at={(main.south east)}, anchor=south west, xshift=0.990cm, yshift=3.630cm,
+  xmode=log, xmin=1039.09, xmax=11133.1, ymin=95, ymax=100.3,
+  title={top tail (P95-100)}, title style={font=\scriptsize},
+  tick label style={font=\tiny}, x tick label style={rotate=40, anchor=north east},
+  grid=both, grid style={dashed, line width=0.2pt, gray!40},
+]
+\addplot[mplpurple, line width=1.2pt, mark=triangle*, mark repeat=2, mark size=2.4pt, mark options={solid, draw=white, line width=0.3pt, fill=mplpurple}, forget plot] table[col sep=comma, x=dispersed, y=percentile] {Plots/Dragonflyplus_single_delay.csv};
+\addplot[mplgreen, line width=1.2pt, mark=square*, mark repeat=2, mark size=2.4pt, mark options={solid, draw=white, line width=0.3pt, fill=mplgreen}, forget plot] table[col sep=comma, x=far, y=percentile] {Plots/Dragonflyplus_single_delay.csv};
+\addplot[mplblue, line width=1.2pt, mark=*, mark repeat=2, mark size=2.4pt, mark options={solid, draw=white, line width=0.3pt, fill=mplblue}, forget plot] table[col sep=comma, x=near, y=percentile] {Plots/Dragonflyplus_single_delay.csv};
+\addplot[draw=none, name path=loi, forget plot] table[col sep=comma, x=band_lower, y=percentile] {Plots/Dragonflyplus_single_delay.csv};
+\addplot[draw=none, name path=hii, forget plot] table[col sep=comma, x=band_upper, y=percentile] {Plots/Dragonflyplus_single_delay.csv};
+\addplot[fill=mplred, fill opacity=0.22, draw=none, forget plot] fill between[of=loi and hii];
+\addplot[mplred, line width=1.2pt, mark=diamond*, mark repeat=2, mark size=2.4pt, mark options={solid, draw=white, line width=0.3pt, fill=mplred}, forget plot] table[col sep=comma, x=random_mean, y=percentile] {Plots/Dragonflyplus_single_delay.csv};
+\end{axis}
+\end{tikzpicture}

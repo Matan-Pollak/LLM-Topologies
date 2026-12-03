@@ -1,0 +1,12 @@
+% Table 2 rows as in the paper: Fat-tree under total PXN, Dragonfly+ and HyperX under noit.
+% Cell = traffic share at worst-case hop increase (1, 2, 3), truncated to three decimals.
+\begin{tabular}{l|ccc}
+\hline
+ & Fat-tree & Dragonfly+ & HyperX \\
+\hline
+GPT 13B, $PP=2$ & (0, 0.301, 0.698) & (1, 0, 0) & (0.851, 0.148, 0) \\
+GPT 13B, $PP=4$ & (0, 0.3, 0.699) & (1, 0, 0) & (0.853, 0.146, 0) \\
+GPT 175B, $PP=8$ & (0, 0.449, 0.55) & (1, 0, 0) & (0.566, 0.433, 0) \\
+Llama 65B, $PP=4$ & (0, 0.488, 0.511) & (1, 0, 0) & (0.766, 0.233, 0) \\
+\hline
+\end{tabular}

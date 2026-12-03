@@ -1,0 +1,11 @@
+% Static network power (18 W per switch port + 9 W per transceiver; HBI not counted).
+% Preamble: see overleaf/README.md (pgfplots, compat=1.18, fillbetween, mpl* colours).
+\begin{tikzpicture}
+\begin{axis}[width=11cm, height=6.5cm, xmode=log, log basis x=2, ymode=log, xtick={64,128,256,512,1024,2048,4096},
+  xticklabels={64,128,256,512,1024,2048,4096}, xlabel={Number of GPUs}, ylabel={Static network power (kW)},
+  grid=both, grid style={dashed, line width=0.25pt}, legend pos=north west, legend cell align=left]
+\addplot[mplblue, thick, mark=*] table[col sep=comma, x=n, y=Fattree_kw] {Plots/fig_static_power_vs_n.csv}; \addlegendentry{Fat-tree}
+\addplot[mplgreen, thick, mark=triangle*] table[col sep=comma, x=n, y=DragonflyPlus_kw] {Plots/fig_static_power_vs_n.csv}; \addlegendentry{Dragonfly+}
+\addplot[mplorange, thick, mark=square*] table[col sep=comma, x=n, y=HyperX_kw] {Plots/fig_static_power_vs_n.csv}; \addlegendentry{HyperX}
+\end{axis}
+\end{tikzpicture}

@@ -1,0 +1,43 @@
+topology,unit,rule,identical,asymmetric_pairs
+fat_tree,none,pxn,True,0
+fat_tree,none,pxn_noit,True,0
+fat_tree,"intra (100, 102)",pxn,True,1680
+fat_tree,"intra (100, 102)",pxn_noit,True,1680
+fat_tree,"intra (33, 38)",pxn,True,1680
+fat_tree,"intra (33, 38)",pxn_noit,True,1680
+fat_tree,"s2t (21, 133)",pxn,True,450
+fat_tree,"s2t (21, 133)",pxn_noit,True,240
+fat_tree,"s2t (97, 129)",pxn,True,450
+fat_tree,"s2t (97, 129)",pxn_noit,True,240
+fat_tree,"inter (128, 136)",pxn,True,0
+fat_tree,"inter (128, 136)",pxn_noit,True,0
+fat_tree,"inter (133, 136)",pxn,True,0
+fat_tree,"inter (133, 136)",pxn_noit,True,0
+dragonfly_plus,none,pxn,True,0
+dragonfly_plus,none,pxn_noit,True,0
+dragonfly_plus,"intra (100, 102)",pxn,True,0
+dragonfly_plus,"intra (100, 102)",pxn_noit,True,0
+dragonfly_plus,"intra (16, 17)",pxn,True,0
+dragonfly_plus,"intra (16, 17)",pxn_noit,True,0
+dragonfly_plus,"s2t (15, 129)",pxn,True,240
+dragonfly_plus,"s2t (15, 129)",pxn_noit,True,0
+dragonfly_plus,"s2t (32, 132)",pxn,True,240
+dragonfly_plus,"s2t (32, 132)",pxn_noit,True,0
+dragonfly_plus,"inter (140, 156)",pxn,True,0
+dragonfly_plus,"inter (140, 156)",pxn_noit,True,0
+dragonfly_plus,"inter (137, 155)",pxn,True,0
+dragonfly_plus,"inter (137, 155)",pxn_noit,True,0
+hyperx,none,pxn,True,0
+hyperx,none,pxn_noit,True,0
+hyperx,"intra (29, 31)",pxn,True,0
+hyperx,"intra (29, 31)",pxn_noit,True,0
+hyperx,"intra (16, 17)",pxn,True,0
+hyperx,"intra (16, 17)",pxn_noit,True,0
+hyperx,"s2t (3, 128)",pxn,True,240
+hyperx,"s2t (3, 128)",pxn_noit,True,0
+hyperx,"s2t (62, 135)",pxn,True,240
+hyperx,"s2t (62, 135)",pxn_noit,True,0
+hyperx,"inter (132, 133)",pxn,True,0
+hyperx,"inter (132, 133)",pxn_noit,True,0
+hyperx,"inter (137, 139)",pxn,True,0
+hyperx,"inter (137, 139)",pxn_noit,True,0

@@ -1,0 +1,21 @@
+% Network cost vs GPUs, used ports; line = default prices ($694/port, $199/transceiver),
+% band = transceiver/port price ratio from 0 to 1.
+% Preamble: see overleaf/README.md (pgfplots, compat=1.18, fillbetween, mpl* colours).
+\begin{tikzpicture}
+\begin{axis}[width=11cm, height=6.5cm, xmode=log, log basis x=2, ymode=log, xtick={64,128,256,512,1024,2048,4096},
+  xticklabels={64,128,256,512,1024,2048,4096}, xlabel={Number of GPUs}, ylabel={Network cost (USD)},
+  grid=both, grid style={dashed, line width=0.25pt}, legend pos=north west, legend cell align=left]
+\addplot[name path=Fattreelo, draw=none, forget plot] table[col sep=comma, x=n, y=Fattree_ratio0_usd] {Plots/fig_cost_vs_n.csv};
+\addplot[name path=Fattreehi, draw=none, forget plot] table[col sep=comma, x=n, y=Fattree_ratio1_usd] {Plots/fig_cost_vs_n.csv};
+\addplot[mplblue, fill opacity=0.18, draw=none, forget plot] fill between[of=Fattreelo and Fattreehi];
+\addplot[mplblue, thick, mark=*] table[col sep=comma, x=n, y=Fattree_usd] {Plots/fig_cost_vs_n.csv}; \addlegendentry{Fat-tree}
+\addplot[name path=DragonflyPluslo, draw=none, forget plot] table[col sep=comma, x=n, y=DragonflyPlus_ratio0_usd] {Plots/fig_cost_vs_n.csv};
+\addplot[name path=DragonflyPlushi, draw=none, forget plot] table[col sep=comma, x=n, y=DragonflyPlus_ratio1_usd] {Plots/fig_cost_vs_n.csv};
+\addplot[mplgreen, fill opacity=0.18, draw=none, forget plot] fill between[of=DragonflyPluslo and DragonflyPlushi];
+\addplot[mplgreen, thick, mark=triangle*] table[col sep=comma, x=n, y=DragonflyPlus_usd] {Plots/fig_cost_vs_n.csv}; \addlegendentry{Dragonfly+}
+\addplot[name path=HyperXlo, draw=none, forget plot] table[col sep=comma, x=n, y=HyperX_ratio0_usd] {Plots/fig_cost_vs_n.csv};
+\addplot[name path=HyperXhi, draw=none, forget plot] table[col sep=comma, x=n, y=HyperX_ratio1_usd] {Plots/fig_cost_vs_n.csv};
+\addplot[mplorange, fill opacity=0.18, draw=none, forget plot] fill between[of=HyperXlo and HyperXhi];
+\addplot[mplorange, thick, mark=square*] table[col sep=comma, x=n, y=HyperX_usd] {Plots/fig_cost_vs_n.csv}; \addlegendentry{HyperX}
+\end{axis}
+\end{tikzpicture}

@@ -1,0 +1,12 @@
+% Table 2 rows, rule: PXN + noit fallback.
+% Cell = traffic share at worst-case hop increase (1, 2, 3); extra categories are listed when nonzero.
+\begin{tabular}{l|ccc}
+\hline
+ & Fat-tree & Dragonfly+ & HyperX \\
+\hline
+GPT 13B, $PP=2$ & (0, 0, 1) & (1, 0, 0) & (0.851, 0.148, 0) \\
+GPT 13B, $PP=4$ & (0, 0, 1) & (1, 0, 0) & (0.853, 0.146, 0) \\
+GPT 175B, $PP=8$ & (0, 0, 1) & (1, 0, 0) & (0.566, 0.433, 0) \\
+Llama 65B, $PP=4$ & (0, 0, 1) & (1, 0, 0) & (0.766, 0.233, 0) \\
+\hline
+\end{tabular}

@@ -1,0 +1,11 @@
+% Per-workload static vs traffic energy, 1024 GPUs, 55 workloads.
+% Preamble: see overleaf/README.md (pgfplots, compat=1.18, fillbetween, mpl* colours).
+\begin{tikzpicture}
+\begin{axis}[width=9cm, height=6.5cm, xmode=log, ymode=log, xlabel={Static energy per workload (J)},
+  ylabel={Traffic energy per workload (J)}, grid=both, grid style={dashed, line width=0.25pt},
+  legend pos=north west, legend cell align=left]
+\addplot[only marks, mark=*, mplblue, mark size=1.5pt] table[col sep=comma, x=Fattree_static_j, y=Fattree_traffic_j] {Plots/fig_energy_scatter.csv}; \addlegendentry{Fat-tree}
+\addplot[only marks, mark=triangle*, mplgreen, mark size=1.5pt] table[col sep=comma, x=DragonflyPlus_static_j, y=DragonflyPlus_traffic_j] {Plots/fig_energy_scatter.csv}; \addlegendentry{Dragonfly+}
+\addplot[only marks, mark=square*, mplorange, mark size=1.5pt] table[col sep=comma, x=HyperX_static_j, y=HyperX_traffic_j] {Plots/fig_energy_scatter.csv}; \addlegendentry{HyperX}
+\end{axis}
+\end{tikzpicture}

@@ -1,0 +1,11 @@
+# Versions the shipped outputs were produced with: Python 3.11.18 (64-bit), Linux.
+# Other versions may change the last digits of floating-point results or the PNG rendering.
+numpy==2.4.4
+pandas==3.0.2
+scipy==1.17.1
+networkx==3.6.1
+matplotlib==3.10.9
+seaborn==0.13.2
+pillow==12.1.1   # used by matplotlib for PNG output
+# Optional, for pipeline/steps/s10_compile_check.py only: pdflatex with pgfplots >= 1.18
+# (TeX Live or MiKTeX; MiKTeX is run with --disable-installer).

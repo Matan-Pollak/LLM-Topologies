@@ -1,0 +1,23 @@
+  topology recomputed_vs_stored_table  expected
+  Fat Tree                  identical identical
+    HyperX                  identical identical
+Dragonfly+                  identical identical
+
+=== single: P99 delay (ms) ===
+scheme        Fat Tree        HyperX          Dragonfly+      
+values -> /home/user/tmp/tmpwbuyj3yv/tail_latency_bars_single.csv
+near          1484            1484            1484            
+far           2969            4453            5938            
+dispersed     5938            4453            5938            
+random        5938+/-0        5938+/-0        7422            
+saved -> /home/user/tmp/tmpwbuyj3yv/tail_latency_bars_single.png
+
+=== concurrent: P99 delay (ms) ===
+scheme        Fat Tree        HyperX          Dragonfly+      
+values -> /home/user/tmp/tmpwbuyj3yv/tail_latency_bars_concurrent.csv
+separate      1484            1484            1484            
+interleaved   5938            5938            5938            
+dispersed     5938            4453            5938            
+random        5938+/-0        5863+/-324      7100+/-571      
+saved -> /home/user/tmp/tmpwbuyj3yv/tail_latency_bars_concurrent.png
+appendix: 14 figures -> /home/user/LLM-Topologies/outputs/work/appendix

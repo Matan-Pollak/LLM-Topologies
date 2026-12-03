@@ -1,0 +1,8 @@
+n,hbi_links,fat_tree_links,fat_tree_switches,dragonfly_plus_links,dragonfly_plus_switches,hyperx_links,hyperx_switches,fat_tree_cfg,dragonfly_plus_cfg,hyperx_cfg
+64,8,73,10,100,16,76,8,"$p = 1, r = 8$","$g = 2, a = 4$",$2 \times 2 \times 2$
+128,16,137,10,216,32,168,16,"$p = 1, r = 16$","$g = 4, a = 4$",$2 \times 2 \times 4$
+256,32,265,10,496,64,368,32,"$p = 1, r = 32$","$g = 8, a = 4$",$2 \times 4 \times 4$
+512,64,521,10,1248,128,800,64,"$p = 1, r = 64$","$g = 16, a = 4$",$4 \times 4 \times 4$
+1024,128,1042,19,3520,256,1856,128,"$p = 2, r = 64$","$g = 32, a = 4$",$4 \times 4 \times 8$
+2048,256,2084,37,11136,512,4224,256,"$p = 4, r = 64$","$g = 64, a = 4$",$4 \times 8 \times 8$
+4096,512,4168,73,38656,1024,9472,512,"$p = 8, r = 64$","$g = 128, a = 4$",$8 \times 8 \times 8$

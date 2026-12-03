@@ -1,0 +1,4 @@
+# Store and check out every file byte for byte (no line-ending conversion on any platform).
+# The pipeline's checks compare files byte for byte, and the tree mixes CRLF and LF files,
+# so Git's autocrlf/text conversion would alter them.
+* -text

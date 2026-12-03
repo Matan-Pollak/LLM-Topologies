@@ -1,0 +1,19 @@
+item,value
+check 1: units and counting reproduce s05a's Fat-tree noit histogram at 128 GPUs,identical
+check 2: Fat-tree total-PXN worst case at 128 GPUs equals the networkx implementation,identical
+check 3: dragonfly_plus total-PXN worst case at 128 GPUs equals its noit worst case,identical
+check 3: hyperx total-PXN worst case at 128 GPUs equals its noit worst case,identical
+Fig 11 (strict): worst-case increase -> ordered pairs,{3: 896}
+Fig 11 (strict): ordered pairs disconnected by some single failure,15360
+Fig 12(a) (total PXN): worst-case increase -> ordered pairs,"{0: 13440, 2: 1920, 3: 896}"
+Fig 12(a) (total PXN): ordered pairs disconnected by some single failure,0
+Fig 13(a) Fat-tree: % of pairs unchanged / unreachable / +1 / +2 / +3,99.8096 / 0 / 0 / 0.154392 / 0.0360249
+Fig 13(a) Dragonfly+: % of pairs unchanged / unreachable / +1 / +2 / +3,99.1617 / 0 / 0.838311 / 0 / 0
+Fig 13(a) HyperX: % of pairs unchanged / unreachable / +1 / +2 / +3,98.7718 / 0 / 1.15971 / 0.0684697 / 0
+Fig 13(b) Fat-tree: % of pairs unchanged / unreachable / +1 / +2 / +3,99.7322 / 0.0855536 / 0.171107 / 0.0105271 / 0.000584839
+Fig 13(b) Dragonfly+: % of pairs unchanged / unreachable / +1 / +2 / +3,99.9454 / 0 / 0.054637 / 0 / 0
+Fig 13(b) HyperX: % of pairs unchanged / unreachable / +1 / +2 / +3,99.8944 / 0 / 0.105586 / 0 / 0
+"Table 2 GPT 13B, $PP=2$","(0, 0.301, 0.698) | (1, 0, 0) | (0.851, 0.148, 0)"
+"Table 2 GPT 13B, $PP=4$","(0, 0.3, 0.699) | (1, 0, 0) | (0.853, 0.146, 0)"
+"Table 2 GPT 175B, $PP=8$","(0, 0.449, 0.55) | (1, 0, 0) | (0.566, 0.433, 0)"
+"Table 2 Llama 65B, $PP=4$","(0, 0.488, 0.511) | (1, 0, 0) | (0.766, 0.233, 0)"

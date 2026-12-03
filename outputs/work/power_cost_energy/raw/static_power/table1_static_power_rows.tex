@@ -1,0 +1,22 @@
+% Static power rows for Table 1 (Rail-only eq. 5, 18 W/port, 9 W/transceiver,
+% used ports, 2 transceivers per network link). Columns: n = 64, 128, 256, 512, 1024, 2048, 4096
+
+% --- Rail-only baseline A: built from radix-128 switches (2-tier rails above 1024 GPUs)
+Static power (kW) & 2.3 & 4.6 & 9.2 & 18.4 & 36.9 & 184.3 & 368.6 \\
+% --- Rail-only baseline B: one switch per rail (no radix cap)
+Static power (kW) & 2.3 & 4.6 & 9.2 & 18.4 & 36.9 & 73.7 & 147.5 \\
+
+% --- Fat-tree
+Static power (kW) & 2.8 & 5.1 & 9.7 & 18.9 & 37.8 & 75.7 & 151.3 \\
+Static power / Rail-only (radix-128 switches) & 1.21 & 1.11 & 1.05 & 1.03 & 1.03 & 0.41 & 0.41 \\
+Static power / Rail-only (one switch per rail) & 1.21 & 1.11 & 1.05 & 1.03 & 1.03 & 1.03 & 1.03 \\
+
+% --- Dragonfly+
+Static power (kW) & 4.2 & 9.4 & 22.2 & 58.2 & 171.6 & 564.5 & 2013.7 \\
+Static power / Rail-only (radix-128 switches) & 1.84 & 2.03 & 2.41 & 3.16 & 4.66 & 3.06 & 5.46 \\
+Static power / Rail-only (one switch per rail) & 1.84 & 2.03 & 2.41 & 3.16 & 4.66 & 7.66 & 13.66 \\
+
+% --- HyperX
+Static power (kW) & 3.0 & 6.8 & 15.3 & 34.0 & 81.8 & 191.2 & 437.8 \\
+Static power / Rail-only (radix-128 switches) & 1.28 & 1.47 & 1.66 & 1.84 & 2.22 & 1.04 & 1.19 \\
+Static power / Rail-only (one switch per rail) & 1.28 & 1.47 & 1.66 & 1.84 & 2.22 & 2.59 & 2.97 \\

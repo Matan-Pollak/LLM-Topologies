@@ -1,0 +1,12 @@
+% Mean energy per workload for two energy-per-bit values
+% Static energy = static power x completion time; traffic energy = e_bit x 8 x sum of link loads.
+% Preamble: see overleaf/README.md (pgfplots, compat=1.18, fillbetween, mpl* colours).
+\begin{tikzpicture}
+\begin{axis}[width=10cm, height=6cm, ybar stacked, bar width=14pt, symbolic x coords={Fattree135pJ,Fattree89pJ,Dragonflyp135pJ,Dragonflyp89pJ,HyperX135pJ,HyperX89pJ}, xtick=data,
+  xticklabels={Fat-tree 135 pJ/bit,Fat-tree 89 pJ/bit,Dragonfly+ 135 pJ/bit,Dragonfly+ 89 pJ/bit,HyperX 135 pJ/bit,HyperX 89 pJ/bit},
+  x tick label style={font=\scriptsize, rotate=40, anchor=north east}, enlarge x limits=0.1, ymin=0, ylabel={Energy (MJ)},
+  ymajorgrids, grid style={dashed, line width=0.25pt, gray!40}, legend pos=north east, legend cell align=left]
+\addplot[fill=mplblue!60, draw=white] table[col sep=comma, x=label, y=static_mj] {Plots/fig_energy_per_bit_cases.csv}; \addlegendentry{static}
+\addplot[fill=gray!40, draw=white] table[col sep=comma, x=label, y=traffic_mj] {Plots/fig_energy_per_bit_cases.csv}; \addlegendentry{traffic}
+\end{axis}
+\end{tikzpicture}
