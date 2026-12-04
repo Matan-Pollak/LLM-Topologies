@@ -2,8 +2,8 @@
 """
 Created on Wed Aug 13 17:26:05 2025
 
-@author: elcha
-@contributor: Eden Avidan (Feb 2026)
+@author: XXXX XXXX
+@contributor: XXXX XXXX, XXXX XXXX
 """
 from dataclasses import dataclass
 import pandas as pd
